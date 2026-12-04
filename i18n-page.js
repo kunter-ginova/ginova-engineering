@@ -2,10 +2,10 @@
 window.GN_PAGE={
 "en": {
 "meta.title": "GiNOVA Engineering | Process and system design for production decisions",
-"meta.desc": "Scoped technical studies for process analysis, capacity assessment and equipment decisions.",
+"meta.desc": "Measured technical work on your own product: process analysis, bottleneck studies, trials and acceptance conditions for equipment.",
 "intro.kicker": "Engineering / GiNOVA",
 "intro.h1": "Process and system design for production decisions.",
-"intro.lede": "Scoped technical studies for process analysis, capacity assessment and equipment decisions.",
+"intro.lede": "Measured technical work on your own product: process analysis, bottleneck studies, trials and acceptance conditions for equipment.",
 "intro.cta1": "Start a technical discussion",
 "intro.cta2": "See the process charts",
 "intro.down": "Continue",
@@ -174,10 +174,10 @@ window.GN_PAGE={
 },
 "tr": {
 "meta.title": "GiNOVA Mühendislik | Üretim kararları için proses ve sistem tasarımı",
-"meta.desc": "Proses analizi, kapasite değerlendirmesi ve ekipman kararları için kapsamı belirlenmiş teknik çalışmalar.",
+"meta.desc": "Kendi ürününüz üzerinde ölçülmüş teknik iş: süreç analizi, darboğaz çalışmaları, denemeler ve ekipman için kabul koşulları.",
 "intro.kicker": "Mühendislik / GiNOVA",
 "intro.h1": "Üretim kararları için proses ve sistem tasarımı.",
-"intro.lede": "Proses analizi, kapasite değerlendirmesi ve ekipman kararları için kapsamı belirlenmiş teknik çalışmalar.",
+"intro.lede": "Kendi ürününüz üzerinde ölçülmüş teknik iş: süreç analizi, darboğaz çalışmaları, denemeler ve ekipman için kabul koşulları.",
 "intro.cta1": "Teknik ihtiyacınızı paylaşın",
 "intro.cta2": "Proses şemalarına bakın",
 "intro.down": "Devam",
